@@ -9,9 +9,33 @@
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
 **Ultimo aggiornamento:** 30 novembre 2026 · app alla versione **1.92.00**
-(pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
+(`2af6c06`, pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
 
-## ▶️ DOVE SIAMO — 25 novembre 2026, leggi questo per primo
+## ▶️ DOVE SIAMO — 30 novembre 2026, leggi questo per primo
+
+**Il 27/11, solo dati:** routine completa (`aggiorna.js`) alle 12:13, calendario e quote
+fino al **10/12** (253 partite), 57 partite di coppa nuove, **167 crediti** rimasti.
+Senza risultato Kortrijk-Mechelen del 23/10 e Castellon-Eibar del 6/11 (quasi certamente
+rinviate). Brighton-Craiova di Conference non era ancora su ESPN.
+
+**Il 29/11:** le istruzioni di RTW per il gruppo, in un documento di claude.ai
+(«Road to weekend, spiegato semplice»). Mattia: *«troppo lunghe, lasciale lì per ora»*.
+
+**Il 30/11** (`1.92.00`, `sql/69`, `2af6c06`, tutto pubblicato):
+- **RTW, «Come scegliamo le partite»**: riga chiusa in cima al PIANO, per tutti. Spiega
+  filtri, viola, stelle (entrano anche oltre i filtri), flag (appuntano), soldi.
+- **RTW, «Se avessi giocato solo il criterio A»** in Archivio: gli stessi passi dal 4/11,
+  solo le gambe viola, stessa puntata. Sul banco: **giocato −101,28 €, solo A +36,12 €**
+  (30 passi, 3 del 29/11 in attesa di risultato). Chi segue vede la propria parte.
+  ⚠️ Un passo vinto senza cash out conta tutte le gambe prese (**pagamento anticipato**).
+- **Partite**: tasto **orario** (prima la più vicina), e la pagina si apre per **scelta**.
+- ⚠️ Riassunto e card guardati solo con dati finti; l'orario provato solo da terminale.
+
+**Da provare con Mattia:** le tre cose del 30/11 sul telefono; le candele dal 6/11; la ✗
+dal pop-up; «Il tuo conto» di chi segue e la Visione Admin degli aiutanti; i 10 € a
+Laboratorio (era a −0,06 in RTW).
+
+## ▶️ Il 25 novembre 2026
 
 **Il 25/11** (`1.90.00`-`1.91.00`, `sql/66`-`68`, tutto pubblicato):
 - **La prova vera è riuscita**: due giocate incassate il 24/11 sera, conto app
@@ -388,7 +412,9 @@ percentuale. Il 30/10: la conferma della giocata in Road to weekend, il tasto
 dei risultati, gli esiti automatici e l'archivio delle spin.
 Il 4/11: il banco di Road to weekend, con trasferimenti, over e dashboard.
 Il 24/11: il flusso di cassa (S1-S6).
-L'ordine consigliato: **prove del 24/11 → AI → RE → 4 → 6 → 1F**.
+Il 30/11: «solo criterio A» in Archivio — guarda il passato dei passi veri; 1F resta la
+misura sul futuro, con regole fisse.
+L'ordine consigliato: **prove del 24-30/11 → AI → RE → 4 → 6 → 1F**.
 
 | | cosa | costo |
 |---|---|---|
@@ -459,7 +485,7 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
-| **RTW: «Come scegliamo le partite»** a comparsa in cima, card **«Solo criterio A»** in Archivio (`sql/69`, `lib/soloA.js`); **Partite: ordine per orario**, si apre per scelta (30/11) | 1.92.00 |
+| **RTW: «Come scegliamo le partite»** a comparsa in cima, card **«Solo criterio A»** in Archivio (`sql/69`, `lib/soloA.js`); **Partite: ordine per orario**, si apre per scelta (30/11) | `2af6c06` |
 | **Candele dal 6/11**, storico RTW, `sql/68` (25/11) | `3bedda1` |
 | **Candele per giorno solare**, giorno della partita, `sql/67` (25/11) | `e37ad71` |
 | **Candele** in Bilancio e spunta **«Cash out»**, `sql/66` (25/11) | `dc930e4` |
