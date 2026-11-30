@@ -8,8 +8,8 @@
 > siamo, cosa è in corso e cosa è ancora aperto**. Lo storico si apre quando
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
-**Ultimo aggiornamento:** 25 novembre 2026 · app alla versione **1.91.00**
-(`3bedda1`, pushato). Migrazioni `sql/54`-`68` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
+**Ultimo aggiornamento:** 30 novembre 2026 · app alla versione **1.92.00**
+(pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
 
 ## ▶️ DOVE SIAMO — 25 novembre 2026, leggi questo per primo
 
@@ -459,6 +459,7 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
+| **RTW: «Come scegliamo le partite»** a comparsa in cima, card **«Solo criterio A»** in Archivio (`sql/69`, `lib/soloA.js`); **Partite: ordine per orario**, si apre per scelta (30/11) | 1.92.00 |
 | **Candele dal 6/11**, storico RTW, `sql/68` (25/11) | `3bedda1` |
 | **Candele per giorno solare**, giorno della partita, `sql/67` (25/11) | `e37ad71` |
 | **Candele** in Bilancio e spunta **«Cash out»**, `sql/66` (25/11) | `dc930e4` |

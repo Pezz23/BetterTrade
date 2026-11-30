@@ -488,7 +488,7 @@ export default function PartitePage() {
           ⚠️ `flex: 0 0` e non `1`: con `1` i due di sotto si allargherebbero
           a metà schermo ciascuno e le due file non si assomiglierebbero più. */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: 5, marginBottom: 12 }}>
-        {[ORDINI.slice(0, 3), ORDINI.slice(3)].map((fila, i) => (
+        {[ORDINI.slice(0, 3), ORDINI.slice(3, 6)].map((fila, i) => (
           <div key={i} style={{ display: 'flex', gap: 4, justifyContent: 'center' }}>
             {fila.map(o => {
               const on = ordine === o.id

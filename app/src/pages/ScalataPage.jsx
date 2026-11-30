@@ -11,6 +11,9 @@ import { usaClassifiche, postoDi } from '../hooks/usaClassifiche'
 import { usaScalate } from '../hooks/usaScalate'
 import TrasferisciConto from '../components/TrasferisciConto'
 import StatisticheRtw from '../components/StatisticheRtw'
+import SoloCriterioA from '../components/SoloCriterioA'
+import Tendina from '../components/Tendina'
+import ComeScegliamo from '../components/ComeScegliamo'
 import BancoUtente from '../components/BancoUtente'
 import { usaPreferenze } from '../hooks/usaPreferenze'
 import { Posizione } from '../components/TestataPartita'
@@ -671,27 +674,7 @@ function ConfermaGiocata({ posta, quota, iniziata = null, onConferma, onSalta = 
 }
 
 /** Una tendina: un titolo con un riassunto, che si apre toccandolo. */
-function Tendina({ titolo, riassunto, children, colore = C.spento }) {
-  const [aperta, setAperta] = useState(false)
-  return (
-    <div style={{ borderTop: `1px solid ${alpha(C.testo, 0.08)}` }}>
-      <button onClick={() => setAperta(a => !a)} style={{
-        display: 'flex', alignItems: 'baseline', gap: SP.m, width: '100%', padding: `${SP.l}px 0`,
-        background: 'transparent', border: 'none', cursor: 'pointer', textAlign: 'left', color: C.testo,
-      }}>
-        <span style={{ fontFamily: F.mono, fontSize: S.base, color: colore, flexShrink: 0 }}>{aperta ? '▾' : '▸'}</span>
-        <span style={{ fontFamily: F.sans, fontSize: S.corpo, fontWeight: 600, color: C.testo, flexShrink: 0 }}>{titolo}</span>
-        {/* ⚠️ Il riassunto si **taglia** e non va a capo: è una riga sola per
-            costruzione, e una larghezza elastica senza `minWidth: 0` uscirebbe. */}
-        {!aperta && riassunto && (
-          <span style={{ flex: 1, minWidth: 0, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap',
-            fontFamily: F.sans, fontSize: S.minuta, color: C.spento }}>{riassunto}</span>
-        )}
-      </button>
-      {aperta && <div style={{ paddingBottom: SP.m }}>{children}</div>}
-    </div>
-  )
-}
+
 
 /**
  * La card in evidenza: il passo da giocare adesso. Riceve **le stesse
@@ -1625,6 +1608,8 @@ function ScalataGuida({ guarda = null }) {
         </div>
       </div>
 
+      {vista === 'piano' && <ComeScegliamo />}
+
       {reg.errore && (
         <Card style={{ marginBottom: 10, borderColor: alpha(C.rosso, .4) }}>
           <div style={{ color: C.rosso, fontSize: S.base, fontFamily: F.sans }}>registro: {reg.errore}</div>
@@ -1645,6 +1630,7 @@ function ScalataGuida({ guarda = null }) {
         {/* ⚠️ Il tasto è nascosto agli altri, il controllo vero sta nella funzione. */}
         {sonoSuper && <ScaricaRisultati onFinito={() => { ricaricaRecenti(); setGiroStat(n => n + 1) }} />}
         <StatisticheRtw aggiorna={giroStat} banco={solaLettura} />
+        <SoloCriterioA aggiorna={giroStat} banco={solaLettura} />
         <Archivio storico={reg.storico} ricariche={reg.ricariche} conto={conto} onResoconto={reg.resoconto} />
       </>)}
       {vista === 'piano' && <>

@@ -16,6 +16,10 @@ export const fondo = (a, b) => (a == null ? 1 : b == null ? -1 : 0)
 // Una chiave per colonna. Quelle che dipendono da VPM arrivano dalla mappa che
 // la pagina costruisce una volta sola.
 export const ORDINI = [
+  // ⚠️ L'orario (30/11/2026, Mattia: *"un ORDINA per orario"*) è **negativo**:
+  // così il primo tocco, che per tutti va dal più grande al più piccolo, dà
+  // la partita più vicina in cima. Una partita senza ora va in fondo al suo giorno.
+  { id: 'orario', label: 'orario',        colore: C.testo,   chiave: r => r.data ? -Number(`${String(r.data).slice(0, 10).replaceAll('-', '')}${(r.ora || '23:59').slice(0, 5).replace(':', '')}`) : null },
   { id: 'quota',  label: 'quota',         colore: C.oro,     chiave: r => r.quotaGiocata ?? r.quota },
   // ⚠️ `attend.` e non `attendibilità` (22/10/2026): da quando i cinque tasti
   // stanno in una griglia 3+2, la colonna è larga ~98px e la parola intera con
@@ -33,7 +37,8 @@ export const ORDINI = [
   { id: 'voto',   label: 'voto',          colore: C.verde,   chiave: (r, v) => v?.get(r.id)?.voto },
 ]
 
-export const ORDINE_DEFAULT = 'voto'
+// ⚠️ Si apre per **scelta** dal 30/11/2026 (Mattia), non più per voto.
+export const ORDINE_DEFAULT = 'scelta'
 
 /**
  * Il confronto di un criterio, con i pari merito già risolti.
