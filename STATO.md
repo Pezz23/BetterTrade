@@ -9,7 +9,7 @@
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
 **Ultimo aggiornamento:** 4 dicembre 2026 · app alla versione **1.93.00**
-(pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
+(`fbfa16c`, pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
 
 ## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
 
@@ -501,7 +501,8 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
-| **League One e Grecia**, quote 1X2 solo `eu` (4/12) | 1.93.00 |
+| Note: **misura `eu` contro `eu+uk`** sull'attendibilità, 0,17 punti in media (4/12) | `c5ed298` |
+| **League One e Grecia**, quote 1X2 solo `eu` (4/12) | `fbfa16c` |
 | **RTW: «Come scegliamo le partite»** a comparsa in cima, card **«Solo criterio A»** in Archivio (`sql/69`, `lib/soloA.js`); **Partite: ordine per orario**, si apre per scelta (30/11) | `2af6c06` |
 | **Candele dal 6/11**, storico RTW, `sql/68` (25/11) | `3bedda1` |
 | **Candele per giorno solare**, giorno della partita, `sql/67` (25/11) | `e37ad71` |
