@@ -21,6 +21,8 @@
   che abbiano attendibilità, VPM e scelta: due greche già viola (Panathinaikos-Aris,
   PAOK-Volos), quindi entrano in Partite e in RTW come le altre.
 - **Quote 1X2 solo europee** (decisione di Mattia): un giro costa ~42 crediti invece di 57.
+  **Misurato** (8 crediti, 67 partite): l'attendibilità si sposta di 0,17 punti in media,
+  0,50 al massimo; favorito e viola non cambiano mai.
 - ⚠️ **Da fare con Mattia:** rinnovare `SUPABASE_ACCESS_TOKEN` (scaduta) e ripubblicare
   la funzione `aggiorna-risultati`, o il tasto del telefono non scarica E2 e G1.
 - Dettagli in `note/dati.md`, in fondo.
@@ -439,7 +441,7 @@ L'ordine consigliato: **prove del 24-30/11 → AI → RE → 4 → 6 → 1F**.
 | 1F | **Il Filtro A sul futuro vero** (proposto il 29/10, **non deciso**): l'app registra da sola ogni schedina che il filtro proporrebbe, con regole fisse; dopo 100 schedine, ROI > 0 **e** gambe sopra 100% → candidato, altrimenti si archivia. Oggi lo storico non può dire di più | da stimare, mezza giornata |
 | 6 | **L'automazione** — i due `.plist` (`aggiornamento.plist` martedì/venerdì, `aggiornamento-orario.plist` solo risultati, zero crediti) **non sono installati**. Dal 30/10 pesa meno: i risultati si scaricano dal telefono col tasto. Resta utile per la routine del martedì e venerdì (quote, football-data, `andamento`). ⚠️ Col Mac in stop non parte: recupera **un** giro al risveglio | 10 minuti |
 | ~~2~~ | ~~**Il routing**~~ — ✅ **fatto il 29/10** (`1.66.00`) | — |
-| ~~4~~ | ✅ **Deciso il 4/12 senza misurare: solo `eu`** (Mattia). Resta da guardare se l'attendibilità si sposta. Era: **La misura `eu` contro `eu,uk`** sull'1X2: se la sola `eu` basta, libera **148 crediti al mese** — ⚠️ più urgente da quando ne restano 55 | 2 crediti, un'ora |
+| ~~4~~ | ✅ **Fatto il 4/12: solo `eu`** (Mattia), misurato dopo: 0,17 punti in media, 0,50 al massimo. Era: **La misura `eu` contro `eu,uk`** sull'1X2: se la sola `eu` basta, libera **148 crediti al mese** — ⚠️ più urgente da quando ne restano 55 | 2 crediti, un'ora |
 | 5 | **U3** — matrice dei risultati esatti e fair odds | 1 giorno |
 | 8 | **Fonti nuove**: xG da FBref (U4), il live (U5). Serie C: nessuna fonte (30/10), lasciata | da stimare |
 

@@ -528,8 +528,12 @@ Polonia su football-data hanno solo risultati e quote: VPM lì sarebbe debole.
 - ⚠️⚠️ **Le quote 1X2 si scaricano solo `eu` dal 04/12/2026** (decisione di Mattia):
   con `eu,uk` un giro sarebbe salito a 63 crediti, circa 550 al mese su 500. Ora 2
   crediti a campionato, **~42 a giro**. Effetto: meno bookmaker nel consenso (in League
-  One e Grecia 11 in media, minimo 6). Non è stato misurato prima se il consenso cambia
-  (era la voce 4 di STATO): da guardare se l'attendibilità si sposta.
+  One e Grecia 11 in media, minimo 6). **Misurato lo stesso giorno** (8 crediti,
+  67 partite di E0, I1, SP1, G1, stesse partite con e senza i book `uk`): l'attendibilità
+  si sposta in media di **0,17 punti** (mediana 0,14, 90% sotto 0,33, massimo **0,50**),
+  e senza `uk` è appena **più alta** (+0,15 in media). Il favorito non cambia mai, nessun
+  viola cambia, la scelta si sposta di 0,18 in media. Alle soglie: Ath Bilbao-Real Madrid
+  60→61, Napoli-Lecce 71→72. I book passano da ~35 a ~19 a partita. **Solo `eu` regge.**
 - ⚠️ Il 04/12 la funzione **non si è ripubblicata**: `SUPABASE_ACCESS_TOKEN` scaduta
   (401). Finché non si rinnova, il tasto del telefono non scarica E2 e G1; la routine del
   Mac sì.
