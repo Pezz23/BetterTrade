@@ -19,6 +19,7 @@ const SIGLE = {
   T1: 'TUR1',
   B1: 'BEL1',
   SC0: 'SCO1',
+  E2: 'ENG3', G1: 'GRE1',   // dal 04/12/2026
   // ⚠️ Le competizioni che football-data NON copre e che arrivano da ESPN
   // (22/10/2026). La sigla qui è corta perché deve stare nella barra dei
   // campionati, larga 40px: `UCL` e non `CHAMPIONS`.
@@ -37,6 +38,7 @@ const NOMI = {
   T1: 'Süper Lig',
   B1: 'Pro League',
   SC0: 'Premiership',
+  E2: 'League One', G1: 'Super League',
   UCL: 'Champions League', UEL: 'Europa League', UECL: 'Conference League',
   N2: 'Eerste Divisie', JPN1: 'J1 League',
 }

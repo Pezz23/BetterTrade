@@ -36,7 +36,7 @@ const arg = (n, d) => { const a = process.argv.find(x => x.startsWith(`--${n}=`)
 const GIORNI = arg('giorni', '3');
 
 // I quindici di football-data: qui ESPN **arricchisce**, non crea.
-const LEGHE = 'E0,E1,I1,I2,SP1,SP2,D1,D2,F1,F2,P1,N1,T1,B1,SC0';
+const LEGHE = 'E0,E1,E2,I1,I2,SP1,SP2,D1,D2,F1,F2,P1,N1,T1,B1,SC0,G1';
 // Le competizioni dove ESPN è l'unica fonte: qui ESPN **crea** la riga.
 const COMPETIZIONI = 'UCL,UEL,UECL,N2,JPN1';
 

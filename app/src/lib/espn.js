@@ -19,7 +19,7 @@ const BASE = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 export const CAMPIONATI = {
   E0: 'eng.1', E1: 'eng.2', I1: 'ita.1', I2: 'ita.2', SP1: 'esp.1', SP2: 'esp.2',
   D1: 'ger.1', D2: 'ger.2', F1: 'fra.1', F2: 'fra.2', P1: 'por.1', N1: 'ned.1',
-  T1: 'tur.1', B1: 'bel.1', SC0: 'sco.1',
+  T1: 'tur.1', B1: 'bel.1', SC0: 'sco.1', E2: 'eng.3', G1: 'gre.1',
   // ── Le competizioni che football-data NON copre (22/10/2026) ───────────────
   // ⚠️⚠️ Per questi ESPN non è la seconda fonte: **è l'unica**. Nei quindici
   // campionati sopra ESPN arricchisce righe che football-data ha già portato

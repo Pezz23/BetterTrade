@@ -153,6 +153,9 @@ export const MISURA = {
   UEL: { angoli: { soglia: 9.5, nostra: 0.523, base: 0.521, n: 1125 }, cartellini: { soglia: 4.5, nostra: 0.567, base: 0.574, n: 1125 } },
   UECL: { angoli: { soglia: 9.5, nostra: 0.543, base: 0.538, n: 208 }, cartellini: { soglia: 4.5, nostra: 0.534, base: 0.553, n: 208 } },
   JPN1: { angoli: { soglia: 9.5, nostra: 0.556, base: 0.529, n: 753 }, cartellini: { soglia: 2.5, nostra: 0.571, base: 0.551, n: 753 } },
+  // League One e Grecia, misurate il 04/12/2026 con lo stesso script.
+  E2: { angoli: { soglia: 10.5, nostra: 0.541, base: 0.545, n: 5276 }, cartellini: { soglia: 3.5, nostra: 0.564, base: 0.545, n: 5276 } },
+  G1: { angoli: { soglia: 8.5, nostra: 0.518, base: 0.501, n: 2122 }, cartellini: { soglia: 5.5, nostra: 0.579, base: 0.574, n: 2122 } },
 }
 
 /**
@@ -259,6 +262,9 @@ export const COEFFICIENTI = {
   T1: { angoli: { b: [1.6677, 0.1452, 0.0910, 0.0138], k: 79.8, n: 2411 }, cartellini: { b: [1.0422, 0.3935, -0.0464, -0.0119, 0.3940], k: 21.2, n: 2411 } },
   B1: { angoli: { b: [1.7592, 0.0933, 0.1173, -0.0168], k: 87.4, n: 2091 }, cartellini: { b: [0.9513, 0.3434, -0.0070, -0.0691, 0.1556], k: 87.5, n: 2091 } },
   SC0: { angoli: { b: [1.1611, 0.4223, 0.0665, 0.0199], k: 76.5, n: 1589 }, cartellini: { b: [0.6740, 0.4498, 0.0528, -0.1232, 0.0726], k: Infinity, n: 1589 } },
+  // League One e Grecia, misurate il 04/12/2026 con lo stesso script.
+  E2: { angoli: { b: [1.1390, 0.3675, 0.1294, -0.0285], k: 60.3, n: 3721 }, cartellini: { b: [0.5098, 0.5473, 0.0442, -0.0819, 0.0000], k: 135.1, n: 3721 } },
+  G1: { angoli: { b: [1.3383, 0.2361, 0.1253, 0.0024], k: 88.2, n: 1697 }, cartellini: { b: [1.1354, 0.5256, -0.1174, -0.0727, 0.1026], k: 180.3, n: 1697 } },
 }
 /**
  * Quanto vale la versione 2, competizione per competizione: **misurato
@@ -285,6 +291,9 @@ export const MISURA_V2 = {
   T1: { angoli: { soglia: 9.5, nostra: 0.528, base: 0.507, n: 2117 }, cartellini: { soglia: 4.5, nostra: 0.558, base: 0.546, n: 2117 } },
   B1: { angoli: { soglia: 9.5, nostra: 0.529, base: 0.539, n: 1859 }, cartellini: { soglia: 3.5, nostra: 0.560, base: 0.552, n: 1859 } },
   SC0: { angoli: { soglia: 10.5, nostra: 0.541, base: 0.522, n: 1410 }, cartellini: { soglia: 3.5, nostra: 0.552, base: 0.510, n: 1410 } },
+  // League One e Grecia, misurate il 04/12/2026 con lo stesso script.
+  E2: { angoli: { soglia: 9.5, nostra: 0.546, base: 0.547, n: 3340 }, cartellini: { soglia: 3.5, nostra: 0.537, base: 0.513, n: 3340 } },
+  G1: { angoli: { soglia: 8.5, nostra: 0.522, base: 0.506, n: 1463 }, cartellini: { soglia: 4.5, nostra: 0.565, base: 0.570, n: 1463 } },
 }
 /**
  * La previsione completa di una partita: versione 2 se la competizione ha i

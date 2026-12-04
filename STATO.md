@@ -8,10 +8,24 @@
 > siamo, cosa è in corso e cosa è ancora aperto**. Lo storico si apre quando
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
-**Ultimo aggiornamento:** 30 novembre 2026 · app alla versione **1.92.00**
-(`2af6c06`, pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
+**Ultimo aggiornamento:** 4 dicembre 2026 · app alla versione **1.93.00**
+(pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
 
-## ▶️ DOVE SIAMO — 30 novembre 2026, leggi questo per primo
+## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
+
+**Il 4/12** (`1.93.00`):
+- Routine completa al mattino: calendario fino al 14/12, 288 partite, crediti di
+  dicembre ripartiti (443 dopo il giro).
+- **League One (ENG3) e Grecia (GRE1)** aggiunte: storico di 8.042 partite, calendario,
+  quote, ESPN, derby, misura di angoli e cartellini, Andamento ricalcolato. Verificato
+  che abbiano attendibilità, VPM e scelta: due greche già viola (Panathinaikos-Aris,
+  PAOK-Volos), quindi entrano in Partite e in RTW come le altre.
+- **Quote 1X2 solo europee** (decisione di Mattia): un giro costa ~42 crediti invece di 57.
+- ⚠️ **Da fare con Mattia:** rinnovare `SUPABASE_ACCESS_TOKEN` (scaduta) e ripubblicare
+  la funzione `aggiorna-risultati`, o il tasto del telefono non scarica E2 e G1.
+- Dettagli in `note/dati.md`, in fondo.
+
+## ▶️ Il 30 novembre 2026
 
 **Il 27/11, solo dati:** routine completa (`aggiorna.js`) alle 12:13, calendario e quote
 fino al **10/12** (253 partite), 57 partite di coppa nuove, **167 crediti** rimasti.
@@ -425,7 +439,7 @@ L'ordine consigliato: **prove del 24-30/11 → AI → RE → 4 → 6 → 1F**.
 | 1F | **Il Filtro A sul futuro vero** (proposto il 29/10, **non deciso**): l'app registra da sola ogni schedina che il filtro proporrebbe, con regole fisse; dopo 100 schedine, ROI > 0 **e** gambe sopra 100% → candidato, altrimenti si archivia. Oggi lo storico non può dire di più | da stimare, mezza giornata |
 | 6 | **L'automazione** — i due `.plist` (`aggiornamento.plist` martedì/venerdì, `aggiornamento-orario.plist` solo risultati, zero crediti) **non sono installati**. Dal 30/10 pesa meno: i risultati si scaricano dal telefono col tasto. Resta utile per la routine del martedì e venerdì (quote, football-data, `andamento`). ⚠️ Col Mac in stop non parte: recupera **un** giro al risveglio | 10 minuti |
 | ~~2~~ | ~~**Il routing**~~ — ✅ **fatto il 29/10** (`1.66.00`) | — |
-| 4 | **La misura `eu` contro `eu,uk`** sull'1X2: se la sola `eu` basta, libera **148 crediti al mese** — ⚠️ più urgente da quando ne restano 55 | 2 crediti, un'ora |
+| ~~4~~ | ✅ **Deciso il 4/12 senza misurare: solo `eu`** (Mattia). Resta da guardare se l'attendibilità si sposta. Era: **La misura `eu` contro `eu,uk`** sull'1X2: se la sola `eu` basta, libera **148 crediti al mese** — ⚠️ più urgente da quando ne restano 55 | 2 crediti, un'ora |
 | 5 | **U3** — matrice dei risultati esatti e fair odds | 1 giorno |
 | 8 | **Fonti nuove**: xG da FBref (U4), il live (U5). Serie C: nessuna fonte (30/10), lasciata | da stimare |
 
@@ -485,6 +499,7 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
+| **League One e Grecia**, quote 1X2 solo `eu` (4/12) | 1.93.00 |
 | **RTW: «Come scegliamo le partite»** a comparsa in cima, card **«Solo criterio A»** in Archivio (`sql/69`, `lib/soloA.js`); **Partite: ordine per orario**, si apre per scelta (30/11) | `2af6c06` |
 | **Candele dal 6/11**, storico RTW, `sql/68` (25/11) | `3bedda1` |
 | **Candele per giorno solare**, giorno della partita, `sql/67` (25/11) | `e37ad71` |

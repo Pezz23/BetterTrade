@@ -34,7 +34,7 @@ ok(dupSt[0].n === 0, 'stessa partita attribuita a due stagioni', String(dupSt[0]
 
 // ── 2. Squadre nel paese sbagliato ─────────────────────────────────────────
 console.log('\n2. Squadre fuori posto');
-const PAESE = { E0:'ING',E1:'ING', I1:'ITA',I2:'ITA', SP1:'SPA',SP2:'SPA', D1:'GER',D2:'GER', F1:'FRA',F2:'FRA', P1:'POR', N1:'OLA', T1:'TUR', B1:'BEL', SC0:'SCO' };
+const PAESE = { E0:'ING',E1:'ING', I1:'ITA',I2:'ITA', SP1:'SPA',SP2:'SPA', D1:'GER',D2:'GER', F1:'FRA',F2:'FRA', P1:'POR', N1:'OLA', T1:'TUR', B1:'BEL', SC0:'SCO', E2:'ING', G1:'GRE' };
 const squadreDiv = await sql`select casa as squadra, array_agg(distinct div) as divs from partite group by casa`;
 const fuoriPosto = squadreDiv.filter(r => new Set(r.divs.map(d => PAESE[d])).size > 1);
 ok(fuoriPosto.length === 0, 'squadre che compaiono in paesi diversi', fuoriPosto.length ? fuoriPosto.slice(0,5).map(r=>`${r.squadra}(${r.divs})`).join(' ') : 'nessuna');

@@ -200,6 +200,40 @@ export const NOMI = {
   // confronto automatico ne risolveva 8 da solo, ma la regola automatica
   // sbaglia in silenzio — è già successo qui con "Paris Saint Germain"
   // finito su "Paris FC", che è un'altra squadra.
+  // Aggiunti il 04/12/2026 con League One e Grecia: nomi di The Odds API
+  // confrontati a mano con quelli della stagione 26/27 in archivio.
+  E2: {
+    "Bradford City": "Bradford",
+    "Bromley FC": "Bromley",
+    "Burton Albion": "Burton",
+    "Cambridge United": "Cambridge",
+    "Doncaster Rovers": "Doncaster",
+    "Huddersfield Town": "Huddersfield",
+    "Leicester City": "Leicester",
+    "Luton Town": "Luton",
+    "Mansfield Town": "Mansfield",
+    "Oxford United": "Oxford",
+    "Peterborough United": "Peterboro",
+    "Plymouth Argyle": "Plymouth",
+    "Sheffield Wednesday": "Sheffield Weds",
+    "Stockport County FC": "Stockport",
+    "Wigan Athletic": "Wigan",
+    "Wimbledon": "AFC Wimbledon",
+    "Wycombe Wanderers": "Wycombe",
+  },
+  G1: {
+    "AE Kifisia FC": "Kifisia",
+    "AEK Athens": "AEK",
+    "Aris Thessaloniki": "Aris",
+    "Atromitos Athens": "Atromitos",
+    "Iraklis FC": "Iraklis",
+    "Kalamata FC": "Kalamata",
+    "Levadiakos": "Levadeiakos",
+    "Olympiakos Piraeus": "Olympiakos",
+    "PAOK Thessaloniki": "PAOK",
+    "Panetolikos Agrinio": "Panetolikos",
+    "Volos FC": "Volos NFC",
+  },
   UCL: {
     "Bodø/Glimt": "Bodo/Glimt",
     "Feyenoord": "Feyenoord Rotterdam",

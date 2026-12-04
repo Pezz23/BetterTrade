@@ -511,3 +511,25 @@ squadra ha attendibilità (dalle quote) ma non VPM.
 ## I nomi sporchi del calendario (24/11/2026)
 
 Il `fixtures.csv` di football-data del 4/11 aveva «KV Mechelen» e «Sheffield Utd»: sono entrati come squadre nuove. Siccome `nostroNome` prende i nomi dal database, il nome sporco vinceva sull'alias: 3 attese in Importazioni e Kortrijk-Mechelen doppia in archivio. Ora si traducono in `normalizzaSquadra` (`import-storico.js`), e **l'alias viene prima del nome così com'è** (provato su 2.613 nomi: cambia solo quello). ⚠️ `controlla-dati` non li vedeva: li chiamava rinviate.
+
+## League One e Grecia, e le quote solo europee (04/12/2026, `1.93.00`)
+
+Mattia: *"aggiungi Grecia e League One"*. Scelti fra i campionati di The Odds API perché
+football-data li ha **completi come i nostri** (tiri, angoli, cartellini, Bet365, 11
+stagioni; la Grecia ha le statistiche dalla 17/18). Austria, Svizzera, Danimarca e
+Polonia su football-data hanno solo risultati e quote: VPM lì sarebbe debole.
+- Codici `E2` (ENG3) e `G1` (GRE1), in: `import-storico.js` (CAMPIONATI), `odds-api.js`
+  (SPORT), `campionati.js`, `espn.js` (`eng.3`, `gre.1`), `derby.js` (lista inglese e
+  sei derby greci di Atene e Salonicco), `aggiorna-risultati.js`, la funzione
+  `aggiorna-risultati` (LEGHE), `audit-archivio.js`, `conteggi.js` (misurati coi due
+  script, come gli altri). Nessun elenco in SQL né nell'app: Partite e RTW li prendono dai dati.
+- Storico: 8.042 partite. Nomi di The Odds API in `nomi-squadre.js` (17 + 11), alias ESPN
+  in `nomi-espn.js` (7): al secondo giro 35 partite su 35 agganciate.
+- ⚠️⚠️ **Le quote 1X2 si scaricano solo `eu` dal 04/12/2026** (decisione di Mattia):
+  con `eu,uk` un giro sarebbe salito a 63 crediti, circa 550 al mese su 500. Ora 2
+  crediti a campionato, **~42 a giro**. Effetto: meno bookmaker nel consenso (in League
+  One e Grecia 11 in media, minimo 6). Non è stato misurato prima se il consenso cambia
+  (era la voce 4 di STATO): da guardare se l'attendibilità si sposta.
+- ⚠️ Il 04/12 la funzione **non si è ripubblicata**: `SUPABASE_ACCESS_TOKEN` scaduta
+  (401). Finché non si rinnova, il tasto del telefono non scarica E2 e G1; la routine del
+  Mac sì.

@@ -19,6 +19,8 @@ export const SPORT = {
   N1: 'soccer_netherlands_eredivisie', P1: 'soccer_portugal_primeira_liga',
   B1: 'soccer_belgium_first_div',     T1: 'soccer_turkey_super_league',
   SC0: 'soccer_spl',
+  // Aggiunti il 04/12/2026 (Mattia): League One e Grecia, storico completo su football-data.
+  E2: 'soccer_england_league1',      G1: 'soccer_greece_super_league',
   // ⚠️⚠️ **Le competizioni che football-data non copre** (22/10/2026). Lo
   // storico di queste arriva da ESPN, che però **non ha le quote**: senza
   // quote non c'è consenso, e senza consenso non c'è attendibilità — cioè la
@@ -81,8 +83,11 @@ export async function chiama(percorso, parametri = {}, tentativi = 4) {
   throw new Error(`${percorso} → rete: ${ultimo.cause?.code || ultimo.message} dopo ${tentativi} tentativi`);
 }
 
-/** Le partite con le quote 1X2 di tutti i bookmaker eu+uk. 2 crediti. */
-export const quote = div => chiama(`/sports/${SPORT[div]}/odds/`, { regions: 'eu,uk', markets: 'h2h', oddsFormat: 'decimal' });
+/** Le partite con le quote 1X2 dei bookmaker europei. 1 credito.
+ * ⚠️ **Solo `eu` dal 04/12/2026** (Mattia): con League One e Grecia un giro
+ * sarebbe salito a 63 crediti, circa 550 al mese su 500. Senza `uk` ogni
+ * campionato costa 2 crediti a giro invece di 3. */
+export const quote = div => chiama(`/sports/${SPORT[div]}/odds/`, { regions: 'eu', markets: 'h2h', oddsFormat: 'decimal' });
 
 /**
  * Le partite col mercato over/under. **1 credito** (una regione sola).

@@ -24,7 +24,7 @@
 //
 // Gli orari si salvano in ora del Regno Unito, come fa football-data.
 //
-// Costo: 3 crediti per campionato — 2 per l'1X2 (eu+uk) e 1 per l'over/under
+// Costo: 2 crediti per campionato — 1 per l'1X2 (solo eu dal 04/12/2026) e 1 per l'over/under
 // (eu) — cioè 45 per giro, ~360 al mese con due giri a settimana sui 500
 // gratuiti.
 //

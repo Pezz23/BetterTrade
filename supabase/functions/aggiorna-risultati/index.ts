@@ -28,7 +28,7 @@ import { aggiornaCampionato, giorniDaGuardare } from '../../../btscout/lib/risul
 import { giornoLocale } from '../../../btscout/lib/date.js'
 
 const GIORNI = 2
-const LEGHE = ['E0', 'E1', 'I1', 'I2', 'SP1', 'SP2', 'D1', 'D2', 'F1', 'F2', 'P1', 'N1', 'T1', 'B1', 'SC0', 'JPN1']
+const LEGHE = ['E0', 'E1', 'I1', 'I2', 'SP1', 'SP2', 'D1', 'D2', 'F1', 'F2', 'P1', 'N1', 'T1', 'B1', 'SC0', 'E2', 'G1', 'JPN1']
 // dove le statistiche le manda il telefono: ESPN è l'unica fonte
 const CON_STATISTICHE = ['JPN1']
 

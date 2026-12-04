@@ -28,6 +28,10 @@ export const CAMPIONATI = {
   T1: 'Süper Lig',
   B1: 'Pro League',
   SC0: 'Premiership',
+  // Aggiunti il 04/12/2026 (Mattia): League One e Grecia. Tiri, angoli e
+  // cartellini come gli altri; la Grecia li ha dalla 17/18.
+  E2: 'League One',
+  G1: 'Super League',
 };
 
 export const STAGIONI = ['1617', '1718', '1819', '1920', '2021', '2122', '2223', '2324', '2425', '2526', '2627'];

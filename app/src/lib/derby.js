@@ -17,6 +17,7 @@
 const PAESE = {
   E0: 'eng', E1: 'eng', I1: 'ita', I2: 'ita', SP1: 'esp', SP2: 'esp', D1: 'ger', D2: 'ger',
   F1: 'fra', F2: 'fra', P1: 'por', N1: 'ned', T1: 'tur', B1: 'bel', SC0: 'sco',
+  E2: 'eng', G1: 'gre',
 }
 
 const COPPIE = {
@@ -67,6 +68,10 @@ const COPPIE = {
   ],
   sco: [
     ['Celtic', 'Rangers'], ['Hearts', 'Hibernian'], ['Dundee', 'Dundee United'],
+  ],  // Aggiunti il 04/12/2026 con la Grecia: i derby di Atene-Pireo e di Salonicco.
+  gre: [
+    ['Olympiakos', 'Panathinaikos'], ['AEK', 'Olympiakos'], ['AEK', 'Panathinaikos'],
+    ['Aris', 'PAOK'], ['Aris', 'Iraklis'], ['Iraklis', 'PAOK'],
   ],
 }
 

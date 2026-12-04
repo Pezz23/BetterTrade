@@ -132,6 +132,15 @@ export const ALIAS = {
   'Rayo Vallecano': 'Vallecano',
   'FC Famalicao': 'Famalicao',
   'Royal Charleroi SC': 'Charleroi',
+  // League One (E2) e Grecia (G1), 04/12/2026: i nomi dedotti dal primo giro,
+  // guardati uno per uno contro l'archivio.
+  'Sheffield Wednesday': 'Sheffield Weds',
+  'Peterborough United': 'Peterboro',
+  'Burton Albion': 'Burton',
+  'Oxford United': 'Oxford',
+  'Asteras Tripoli': 'Asteras Tripolis',
+  'Levadiakos': 'Levadeiakos',
+  'Olympiacos': 'Olympiakos',
 };
 
 /**
