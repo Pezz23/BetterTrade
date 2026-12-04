@@ -8,8 +8,8 @@
 > siamo, cosa è in corso e cosa è ancora aperto**. Lo storico si apre quando
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
-**Ultimo aggiornamento:** 4 dicembre 2026 · app alla versione **1.93.00**
-(`fbfa16c`, pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 8** (con E2 e G1).
+**Ultimo aggiornamento:** 4 dicembre 2026 · app alla versione **1.94.00**
+(pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 8** (con E2 e G1).
 
 ## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
 
@@ -28,6 +28,10 @@
   sola lettura. Funzione `aggiorna-risultati` ripubblicata (versione 8): il tasto del telefono
   scarica anche E2 e G1. **Provato da Mattia col tasto il 4/12: funziona.**
 - Dettagli in `note/dati.md`, in fondo.
+- **Visita guidata di RTW** (`1.94.00`, briefing del brain): il «?» rosso in «Come scegliamo
+  le partite» spiega i passi dallo stato del giro, per chi gioca, chi segue e l'aiutante. Non
+  preme niente (provato su pagina finta). «Come scegliamo» ora la vede anche chi segue il banco.
+  ⚠️ **Da provare con Mattia sul telefono**, uno stato alla volta. Dettagli in `note/scalata.md`.
 
 ## ▶️ Il 30 novembre 2026
 
@@ -503,6 +507,7 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
+| **Visita guidata di RTW** («?» rosso, `lib/guidaRtw.js`, `GuidaRtw`, `scripts/prova-guida.mjs`); «Come scegliamo» anche per chi segue (4/12) | 1.94.00 |
 | Note: **misura `eu` contro `eu+uk`** sull'attendibilità, 0,17 punti in media (4/12) | `c5ed298` |
 | **League One e Grecia**, quote 1X2 solo `eu` (4/12) | `fbfa16c` |
 | **RTW: «Come scegliamo le partite»** a comparsa in cima, card **«Solo criterio A»** in Archivio (`sql/69`, `lib/soloA.js`); **Partite: ordine per orario**, si apre per scelta (30/11) | `2af6c06` |

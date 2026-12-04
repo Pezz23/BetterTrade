@@ -1054,3 +1054,15 @@ In Bilancio, dal **giorno 1** (24/11/2026 14:00 UTC, `giorno_uno()`): conto comu
 - **«Se avessi giocato solo il criterio A»** in Archivio, sotto i numeri (Mattia: *"seguo le A ma aggiungo partite a mano"*). Scelta (a): **gli stessi passi, solo le gambe A, stessa puntata**, dal 4/11; passo senza A = non giocato; tutte A = soldi veri. Regola in `lib/soloA.js`, dati da `solo_criterio_a` (stessa riservatezza di `statistiche_rtw`: chi segue vede la sua parte).
 - ⚠️ **Un passo vinto senza cash out ha tutte le gambe pagate**, anche se il risultato finale dice perso: è il **pagamento anticipato**. Il 22/11 Atalanta-Inter 4-4 e Marseille-Le Mans 2-3 stavano in un passo pagato 189 €. Il finale si guarda solo su persi e cash out. Limite noto: su un passo **perso** una gamba A pagata in anticipo ma finita male conta persa.
 - Il «giocato davvero» della card **non è** il GUADAGNO sopra: lì entrano l'allineamento e i passi senza risultato, qui solo i passi confrontabili. Al 30/11 sul banco: −101,28 € giocato, +36,12 € solo A (30 passi, 3 in attesa).
+
+## La visita guidata (04/12/2026, `1.94.00`)
+
+Briefing `2026-12-04-visita-guidata-rtw-v1.0`, risposta in `briefing/risposte/`.
+
+- Il **«?» rosso** in «Come scegliamo le partite» (rosso per scelta di Mattia) fa partire la visita. Niente avvio automatico, niente memoria del «già visto». Sta **accanto** al pulsante della tendina (`Tendina`, proprietà `azione`), non dentro.
+- **I testi stanno in `lib/guidaRtw.js`**: 3 ruoli (`gioca` = superadmin o giro personale, `segue` = copia il banco, `guarda` = aiutante in Visione Admin) × 4 stati del giro (`statoGiro`: nessuno, daConfermare, inCorso, finito). Un «passo perso» non è uno stato: `chiudi_giro_perso` riapre subito un giro, quindi la visita lo racconta. Numeri dalle costanti.
+- **I bersagli sono attributi `data-guida`** (filtri, conto, percentuale, passo, conferma, esito, reset, archivio). ⚠️ Se si toglie o si rinomina uno di questi, **`node scripts/prova-guida.mjs`** (da `app/`) fallisce: controlla anche i limiti dei testi (3 frasi, 75 parole) e lo stato su casi noti.
+- ⚠️⚠️ **La visita non preme mai niente** (`GuidaRtw`): si disegna in un portale fuori da `#root`, che diventa `inert`; un velo raccoglie i tocchi e la luce sul pulsante ha `pointerEvents: none`. Provato il 4/12 su una pagina finta (tocco, mouse e Tab sul pulsante illuminato: zero pressioni; a visita chiusa il pulsante risponde).
+- ⚠️ Esc si ascolta **in cattura**: il portale ferma la propagazione, e un ascoltatore normale su `window` non lo sentiva più.
+- Un bersaglio che non compare entro 1,5 s **non salta il passo** (Beautify lo saltava): diventa un fumetto al centro.
+- Chi segue il banco ora vede «Come scegliamo le partite» anche lui: il 30/11 era finita solo nella pagina di chi gioca.

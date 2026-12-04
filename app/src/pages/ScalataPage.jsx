@@ -14,6 +14,7 @@ import StatisticheRtw from '../components/StatisticheRtw'
 import SoloCriterioA from '../components/SoloCriterioA'
 import Tendina from '../components/Tendina'
 import ComeScegliamo from '../components/ComeScegliamo'
+import { statoGiro } from '../lib/guidaRtw'
 import BancoUtente from '../components/BancoUtente'
 import { usaPreferenze } from '../hooks/usaPreferenze'
 import { Posizione } from '../components/TestataPartita'
@@ -603,7 +604,7 @@ function TastiEsito({ esito, setEsito, fissato = false, onFissa = null, conferma
     }}>{segno}</button>
   )
   return (
-    <div style={{ display: 'flex', alignItems: 'center', gap: SP.s, justifyContent: 'flex-end' }}>
+    <div data-guida="esito" style={{ display: 'flex', alignItems: 'center', gap: SP.s, justifyContent: 'flex-end' }}>
       <span style={{ fontFamily: F.sans, fontSize: S.micro, color: C.fioco, marginRight: 'auto' }}>
         {esito === 'vinto' ? 'vinto' : esito === 'perso' ? 'perso'
             : confermato ? 'giocata · segna l’esito' : fissato ? 'fissato' : 'da giocare'}
@@ -637,7 +638,7 @@ function TastiEsito({ esito, setEsito, fissato = false, onFissa = null, conferma
 function ConfermaGiocata({ posta, quota, iniziata = null, onConferma, onSalta = null, fissato = false, onFissa = null }) {
   const virgola = (x) => x.toFixed(2).replace('.', ',')
   return (
-    <div>
+    <div data-guida="conferma">
       {iniziata && (
         <div style={{ display: 'flex', alignItems: 'baseline', gap: SP.m, flexWrap: 'wrap', marginBottom: SP.m,
           fontFamily: F.sans, fontSize: S.minuta, color: C.ambra }}>
@@ -699,7 +700,7 @@ function PassoHero(props) {
        pallino nell'elenco: è il legame fra il passo e le sue partite. */
     // ⚠️ Senza il filo spesso a sinistra (Mattia, 29/10/2026): il colore del
     // passo lo portano il bordo sottile e il titolo.
-    <Card style={{ marginBottom: SP.ml, borderColor: alpha(col, 0.5) }}>
+    <Card data-guida="passo" style={{ marginBottom: SP.ml, borderColor: alpha(col, 0.5) }}>
       <TitoloCard colore={col} destra={
         <span style={{ fontFamily: F.sans, fontSize: S.base, color: C.spento }}>
           {nomeGiorno(gio)} {gg(gio)}{ora ? ` · ${ora}` : ''}
@@ -1601,14 +1602,15 @@ function ScalataGuida({ guarda = null }) {
             commutare, e un interruttore con un bottone solo è un comando che
             non comanda. */}
         {/* ⚠️ Dal 24/10/2026 c'è per tutti: ognuno ha il suo registro. */}
-        <div style={{ display: 'flex', gap: 4 }}>
+        <div data-guida="archivio" style={{ display: 'flex', gap: 4 }}>
           {[['piano', 'PIANO'], ['archivio', `ARCHIVIO${reg.storico?.length ? ` ${reg.storico.filter(x => x.stato === 'chiusa').length}` : ''}`]].map(([k, l]) => (
             <Tasto key={k} attivo={modo === k} onClick={() => setModo(k)} colore={C.celestePieno}>{l}</Tasto>
           ))}
         </div>
       </div>
 
-      {vista === 'piano' && <ComeScegliamo />}
+      {vista === 'piano' && <ComeScegliamo ruolo={solaLettura ? 'guarda' : 'gioca'}
+        stato={statoGiro({ aperto: !!aperta, passi: reg.passi, frontiera, totali: reg.passi.length })} />}
 
       {reg.errore && (
         <Card style={{ marginBottom: 10, borderColor: alpha(C.rosso, .4) }}>
@@ -1651,7 +1653,7 @@ function ScalataGuida({ guarda = null }) {
       {/* ⚠️ Dal 24/10/2026 la vede **ognuno sul suo conto**: il motivo per
           nasconderla agli utenti era che il conto era quello di Admin. */}
       {/* ── I tasti di selezione ───────────────────────────────────────── */}
-      <Card style={{ marginBottom: 10 }}>
+      <Card data-guida="filtri" style={{ marginBottom: 10 }}>
         {/* ⚠️ **Il consigliato sta qui, in testa e a destra** (richiesta di
             Mattia): accanto ai tasti delle regole non si capiva cosa fosse —
             sembrava una terza regola. E **dice su cosa si basa**: la prima
@@ -1731,7 +1733,7 @@ function ScalataGuida({ guarda = null }) {
           sceso sotto «LA SCALETTA», separato dalle operazioni sul conto.
           ⚠️ Il conto si legge **sempre**: è quello che dice *"se perdo 300 € e
           ne incasso 200, sono in perdita"* (Mattia, 24/10/2026). */}
-      <Card style={{ marginBottom: 12 }}>
+      <Card data-guida="conto" style={{ marginBottom: 12 }}>
         <TitoloCard>{inBanco ? 'IL BANCO' : 'GESTIONE BANKROLL'}</TitoloCard>
         <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: SP.m, marginTop: SP.l }}>
           {[[inBanco ? 'Conto banco' : 'Conto', conto.conto, C.testo], ['Puntata', casse.inGioco, C.oro]].map(([l, v, col]) => (
@@ -1752,7 +1754,7 @@ function ScalataGuida({ guarda = null }) {
             29/10/2026: *"per cambiare la % bisogna stoppare la scalata"*). A
             scalata aperta il selettore non c'è e lo si dice: un selettore
             spento inviterebbe a premerlo. */}
-        <div style={{ marginTop: SP.l, paddingTop: SP.m, borderTop: `1px solid ${alpha(C.testo, 0.08)}` }}>
+        <div data-guida="percentuale" style={{ marginTop: SP.l, paddingTop: SP.m, borderTop: `1px solid ${alpha(C.testo, 0.08)}` }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: SP.m, flexWrap: 'wrap' }}>
             <span style={{ fontFamily: F.sans, fontSize: S.base, color: C.testo }}>Percentuale di puntata</span>
             <span style={{ marginLeft: 'auto' }}>
@@ -2130,7 +2132,7 @@ function ScalataGuida({ guarda = null }) {
           e rara, e stava gridando quanto ▶ APRI. Resta rossa e sopra
           l'elenco, ma piccola e senza fondo — il fondo arriva solo quando è
           armata, cioè quando sta per fare qualcosa. */}
-      {!solaLettura && <div style={{ display: 'flex', justifyContent: 'flex-end', marginTop: SP.l }}>
+      {!solaLettura && <div data-guida="reset" style={{ display: 'flex', justifyContent: 'flex-end', marginTop: SP.l }}>
       <button style={{ padding: '5px 12px', cursor: 'pointer', borderRadius: R.m,
         background: armaNuovo ? alpha(C.rosso, 0.18) : 'transparent',
         border: `1px solid ${alpha(C.rosso, armaNuovo ? 0.7 : 0.35)}`, color: C.rosso, fontFamily: F.sans, fontSize: S.minuta }}

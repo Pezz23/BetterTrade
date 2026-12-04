@@ -16,6 +16,8 @@ import { C, F, S, SP, alpha } from '../theme'
 import { Card, Attesa, Etichetta } from './ui'
 import TrasferisciConto from './TrasferisciConto'
 import StatisticheRtw from './StatisticheRtw'
+import ComeScegliamo from './ComeScegliamo'
+import { statoGiro } from '../lib/guidaRtw'
 
 // ROAD TO WEEKEND per chi ha la spunta «copia il banco» (Mattia, 04/11/2026):
 // vede i passi del superadmin e cosa succede ai SUOI soldi, senza toccare niente.
@@ -112,7 +114,7 @@ export default function BancoUtente({ CardPasso, coloreDi }) {
     <div style={{ padding: '12px 12px 90px' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', margin: '4px 0 10px', gap: SP.s }}>
         <h2 style={{ fontSize: S.titolo, fontFamily: F.sans, letterSpacing: '0.1em', color: C.testo, margin: 0 }}>ROAD TO WEEKEND</h2>
-        <div style={{ display: 'flex', gap: 4, flexShrink: 0 }}>
+        <div data-guida="archivio" style={{ display: 'flex', gap: 4, flexShrink: 0 }}>
           {[['piano', 'PIANO'], ['archivio', 'ARCHIVIO']].map(([k, l]) => (
             <button key={k} onClick={() => setVista(k)} style={{ padding: '5px 10px', fontSize: S.base, fontFamily: F.sans, cursor: 'pointer',
               color: vista === k ? C.celestePieno : C.spento, background: vista === k ? `linear-gradient(${alpha(C.celestePieno, .14)},${alpha(C.celestePieno, .14)}), ${C.card}` : C.card,
@@ -133,8 +135,11 @@ export default function BancoUtente({ CardPasso, coloreDi }) {
         {(dati?.storico || []).map(p => <Passo key={p.id} p={{ ...p, mia_puntata: p.puntata }} stima={0} />)}
       </>}
 
+      {/* ⚠️ Anche per chi segue (04/12/2026): il 30/11 la card era finita solo
+          nella pagina di chi gioca, e Mattia l'aveva chiesta per tutti. */}
+      {vista === 'piano' && <ComeScegliamo ruolo="segue" stato={statoGiro({ aperto: passi.length > 0, passi })} />}
       {vista === 'piano' && <>
-      <Card style={{ marginBottom: SP.m }}>
+      <Card data-guida="conto" style={{ marginBottom: SP.m }}>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: SP.s }}>
           {[['CONTO', eur(conto), C.oro], ['VERSATO', eur(versato), C.testo],
             ['RISULTATO', conSegno(risultato), risultato >= 0 ? C.verde : C.rosso]].map(([l, v, col]) => (
