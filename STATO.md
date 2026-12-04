@@ -514,7 +514,7 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
-| **Export per AroS**: `btscout/scripts/export-aros.js`, regole in `lib/export-aros.js`, in coda a `aggiorna.js` (4/12) | (questo) |
+| **Export per AroS**: `btscout/scripts/export-aros.js`, regole in `lib/export-aros.js`, in coda a `aggiorna.js` (4/12) | `692bbe8` |
 | **Visita guidata di RTW** («?» rosso, `lib/guidaRtw.js`, `GuidaRtw`, `scripts/prova-guida.mjs`); «Come scegliamo» anche per chi segue (4/12) | 1.94.00 |
 | Note: **misura `eu` contro `eu+uk`** sull'attendibilità, 0,17 punti in media (4/12) | `c5ed298` |
 | **League One e Grecia**, quote 1X2 solo `eu` (4/12) | `fbfa16c` |
