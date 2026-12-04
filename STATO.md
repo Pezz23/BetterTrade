@@ -26,7 +26,7 @@
 - ✅ **Chiave di Supabase rinnovata** (`SUPABASE_ACCESS_TOKEN`), **scade il 4/12/2027**: ristretta al
   solo progetto BetterTrade, con Edge Functions in lettura e scrittura e Project settings in
   sola lettura. Funzione `aggiorna-risultati` ripubblicata (versione 8): il tasto del telefono
-  scarica anche E2 e G1. Da provare col tasto alla prima occasione.
+  scarica anche E2 e G1. **Provato da Mattia col tasto il 4/12: funziona.**
 - Dettagli in `note/dati.md`, in fondo.
 
 ## ▶️ Il 30 novembre 2026
