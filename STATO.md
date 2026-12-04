@@ -9,7 +9,7 @@
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
 **Ultimo aggiornamento:** 4 dicembre 2026 · app alla versione **1.93.00**
-(`fbfa16c`, pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 7**.
+(`fbfa16c`, pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 8** (con E2 e G1).
 
 ## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
 
@@ -23,8 +23,10 @@
 - **Quote 1X2 solo europee** (decisione di Mattia): un giro costa ~42 crediti invece di 57.
   **Misurato** (8 crediti, 67 partite): l'attendibilità si sposta di 0,17 punti in media,
   0,50 al massimo; favorito e viola non cambiano mai.
-- ⚠️ **Da fare con Mattia:** rinnovare `SUPABASE_ACCESS_TOKEN` (scaduta) e ripubblicare
-  la funzione `aggiorna-risultati`, o il tasto del telefono non scarica E2 e G1.
+- ✅ **Chiave di Supabase rinnovata** (`SUPABASE_ACCESS_TOKEN`), **scade il 4/12/2027**: ristretta al
+  solo progetto BetterTrade, con Edge Functions in lettura e scrittura e Project settings in
+  sola lettura. Funzione `aggiorna-risultati` ripubblicata (versione 8): il tasto del telefono
+  scarica anche E2 e G1. Da provare col tasto alla prima occasione.
 - Dettagli in `note/dati.md`, in fondo.
 
 ## ▶️ Il 30 novembre 2026
@@ -573,7 +575,7 @@ state provate simulando uno user e un admin in una transazione annullata.
 | ~~**L'esito delle spin da PROPOSTO ad AUTOMATICO**~~ | ✅ **30/10**, lo stesso giorno (`1.77.00`): automatico, solo nelle caselle vuote |
 | ~~**Logout e salto a Partite**~~ | ✅ **31/10**: corretti in `1.77.01` e confermati da Mattia sul telefono (*"sembra funzionare"*). Se il logout tornasse, le prossime cause da guardare: il rinnovo del token stesso, o più schede aperte |
 | ~~**Risultati ESPN in attesa in Importazioni**~~ | ✅ **1/11**: risolti alla base (deduzione dall'avversario, data esatta, chiusura automatica): 12 chiuse, 0 in attesa. Se ne ricompare una, `importa-espn.js` stampa il nome dedotto da aggiungere agli alias |
-| **La chiave personale di Supabase scade** (30/10) | `SUPABASE_ACCESS_TOKEN` in `app/.env`, solo Edge Functions, con scadenza: serve **solo per ripubblicare** la funzione `aggiorna-risultati` (che online continua a girare). Quando la pubblicazione la rifiuta, se ne genera una nuova (istruzioni in `note/dati.md`) |
+| **La chiave personale di Supabase scade** (30/10) | `SUPABASE_ACCESS_TOKEN` in `app/.env`, solo Edge Functions, con scadenza: serve **solo per ripubblicare** la funzione `aggiorna-risultati` (che online continua a girare). Quando la pubblicazione la rifiuta, se ne genera una nuova (istruzioni in `note/dati.md`). ⚠️ Rinnovata il 4/12/2026, **scade il 4/12/2027**: si crea come token **di progetto** (non legacy) col preset «No access», poi solo **Edge Functions: Read and write** e **Project settings: Read only** |
 | **Il tasto dei risultati non ricalcola `andamento`** (30/10) | scelta: è un lavoro di minuti, lo fa la routine del Mac. Fino ad allora la pagina Andamento resta indietro sui risultati scaricati dal telefono |
 | **Coppe senza il tasto** (30/10) | Champions & co. le scrive solo il Mac (`importa-competizione.js`): ESPN è l'unica fonte, e dal telefono arriverebbero senza statistiche che nessuno completerebbe |
 | **Road to weekend 1.77 non giocata dal vero** (30/10) | la conferma l'ha vista Mattia in `npm run dev` su una schedina vera (Waregem · Casa Pia · Villarreal, 11 €); il giro completo — esito, ✗ con archivio, giro nuovo, matita, «salta» — lo prova **nel weekend 31/10-1/11** (voce 00). Nel database: `sql/50` provata da NickV, `sql/51` da Admin, in transazioni annullate |
