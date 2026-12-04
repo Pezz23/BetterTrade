@@ -1066,3 +1066,4 @@ Briefing `2026-12-04-visita-guidata-rtw-v1.0`, risposta in `briefing/risposte/`.
 - ⚠️ Esc si ascolta **in cattura**: il portale ferma la propagazione, e un ascoltatore normale su `window` non lo sentiva più.
 - Un bersaglio che non compare entro 1,5 s **non salta il passo** (Beautify lo saltava): diventa un fumetto al centro.
 - Chi segue il banco ora vede «Come scegliamo le partite» anche lui: il 30/11 era finita solo nella pagina di chi gioca.
+- ✅ **Provata da Mattia sul telefono il 4/12, sulla pagina vera: funziona.**

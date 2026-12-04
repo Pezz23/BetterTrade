@@ -31,7 +31,7 @@
 - **Visita guidata di RTW** (`1.94.00`, briefing del brain): il «?» rosso in «Come scegliamo
   le partite» spiega i passi dallo stato del giro, per chi gioca, chi segue e l'aiutante. Non
   preme niente (provato su pagina finta). «Come scegliamo» ora la vede anche chi segue il banco.
-  ⚠️ **Da provare con Mattia sul telefono**, uno stato alla volta. Dettagli in `note/scalata.md`.
+  ✅ **Provata da Mattia sul telefono il 4/12: funziona.** Dettagli in `note/scalata.md`.
 
 ## ▶️ Il 30 novembre 2026
 

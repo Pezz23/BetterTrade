@@ -106,4 +106,5 @@ Mattia ha detto sì a tutte e due le domande. Fatto come descritto sopra, con du
 Verificato: `prova-guida.mjs` verde (3 ruoli × 4 stati, 50 fumetti); lint 0 errori; build.
 Su una pagina finta a 375 e 320 px: sotto il dito, sul pulsante illuminato, c'è il velo;
 `#root` inerte; tocco, mouse e Tab non premono il pulsante; Esc chiude; a visita chiusa il
-pulsante risponde; bersaglio assente → fumetto al centro. Manca la prova di Mattia sul telefono.
+pulsante risponde; bersaglio assente → fumetto al centro. **Provata da Mattia sul telefono il
+4/12: funziona.**
