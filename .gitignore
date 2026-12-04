@@ -26,3 +26,6 @@ app/.schermate/
 
 # file temporanei dello strumento di Supabase
 supabase/.temp/
+
+# Le copie dell export per AroS: soldi veri, non si versionano
+btscout/export-aros/

@@ -368,6 +368,7 @@ node --env-file=.env scripts/importa-competizione.js --comp=UCL --da=2016 --eseg
 #      comparire fra le consigliate finché le quote non arrivano da The Odds API.
 #   comp: UCL · UEL · UECL · N2 (Olanda 2) · JPN1 (stagione ad anno solare)
 node --env-file=.env scripts/aggiorna-risultati.js --esegui   # OGNI ORA: solo i risultati, zero crediti
+node --env-file=.env scripts/export-aros.js --mese=2026-11 [--esegui]   # i soldi di MattiaP per AroS (note/dati.md); --chiedi in coda a aggiorna.js
 # la funzione del tasto «Scarica risultati» (da app/, con SUPABASE_ACCESS_TOKEN in .env):
 #   npx supabase@2.122.0 functions deploy aggiorna-risultati --project-ref <ref> --use-api
 #   ⚠️ Non è `aggiorna.js` più spesso: quella spende 30 crediti di The Odds API

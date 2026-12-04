@@ -9,6 +9,8 @@
 //   5. importa-prossime-odds tre settimane di partite da The Odds API, col consenso
 //                            (crediti: si esegue SOLO con --esegui, mai a vuoto)
 //   6. calcola-andamento     la tabella della pagina Andamento, sui risultati nuovi
+//   e in coda: export-aros --chiedi  se un mese è chiuso e non esportato, chiede
+//                            se esportare i dati economici di MattiaP per AroS
 //
 // Se un passo fallisce si ferma lì: i passi dopo dipendono da quello prima.
 // ⚠️ Due eccezioni. Il 6: `andamento` è una tabella **derivata** da `partite`,
@@ -73,6 +75,17 @@ try {
     stdio: 'inherit', cwd: join(qui, '..'),
   });
 } catch { /* esce 1 quando trova qualcosa: l'ha già scritto lui */ }
+console.log();
+
+// I dati economici per AroS (Mattia, 4/12/2026: «quando aggiorniamo i dati
+// partite alla fine deve chiedere esporto i dati economici»). Chiede solo se
+// c'è un mese chiuso non ancora esportato; senza terminale stampa il comando.
+// ⚠️ Come i controlli, non ferma la routine: le partite sono già aggiornate.
+try {
+  execFileSync(process.execPath, ['--env-file=.env', join(qui, 'export-aros.js'), '--chiedi'], {
+    stdio: 'inherit', cwd: join(qui, '..'),
+  });
+} catch { console.error('⚠️ il controllo dei dati economici per AroS è fallito: lancialo a mano con --chiedi'); }
 
 console.log(tolleratoFallito
   ? '⚠️ aggiornamento completato, ma un passo è fallito: è scritto sopra quale'

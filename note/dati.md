@@ -537,3 +537,41 @@ Polonia su football-data hanno solo risultati e quote: VPM lì sarebbe debole.
 - ⚠️ Il 04/12 la funzione **non si è ripubblicata**: `SUPABASE_ACCESS_TOKEN` scaduta
   (401). Finché non si rinnova, il tasto del telefono non scarica E2 e G1; la routine del
   Mac sì.
+  **Risolto lo stesso giorno**: chiave rinnovata (scade il 4/12/2027), funzione alla versione 8.
+
+## L'export dei soldi per il Contabile di AroS (04/12/2026)
+
+Briefing di AroS: `AroS/briefing/da-applicare/export-bettertrade.md` (v2). Un CSV al mese,
+`bettertrade-AAAA-MM.csv`, in `AroS/conti/import/`, per il conto «Tipster» di AroS.
+
+- ⚠️⚠️ **Solo i soldi di MattiaP, dal 26/11/2026** (Mattia, 4/12: aveva detto anche
+  superadmin, poi ha cambiato idea; e Admin, che tiene il banco, non ha soldi suoi: le
+  puntate del banco sono di chi lo segue, e quelle **non devono mai uscire**). Utente,
+  lettera dell'id (`b`), data di partenza e cartella stanno in `btscout/.env` (`AROS_*`).
+- **Gli eventi vengono da `eventi_soldi`** (`sql/67`), il registro dei soldi dell'app: lo
+  stesso calcolo, non una copia. Lettura con la connessione di `btscout` (Mattia: «il
+  metodo più semplice»): la sola lettura è una regola dello script, non del database.
+- Traduzione (`lib/export-aros.js`, provata da `scripts/prova-export-aros.js` su eventi
+  finti): passo e slot → `ricavo`/`perdita`; deposito → `versamento`; prelievo →
+  `prelievo`, **con un testo fisso, mai la nota** (testo libero, può avere nomi). Un
+  **trasferimento** cassa ↔ RTW non entra (resta dentro Tipster), ma le sue due righe
+  devono fare zero. Una **correzione** non è un risultato: va in
+  `btscout/export-aros/correzioni-AAAA-MM.md` e la decide Mattia. Un tipo sconosciuto,
+  un altro utente o un id doppio **fermano tutto** senza scrivere.
+- ⚠️ **Il mese e la `data` sono il giorno in cui si segna l'esito, a Roma**, non quello
+  della partita (che usano le candele): una partita del 31/12 segnata il 1/1 è di gennaio.
+- ⚠️ **Un id è per sempre**: il Contabile non registra due volte un id che ha già. Un passo
+  a cui la matita toglie l'esito può essere risegnato in un altro mese: lo script legge
+  le copie di **tutti** i mesi in `btscout/export-aros/` (gitignorata) e un id già
+  esportato non torna nel CSV ma va in `differenze-AAAA-MM.md`, come una riga cambiata o
+  sparita quando si rifà un mese. Una giornata di slot non cambia mai (si scrive intera e
+  al massimo si cancella): la sua data di creazione è quella di chiusura.
+- **Solo mesi chiusi.** In coda a `aggiorna.js` gira `export-aros.js --chiedi`: se un mese
+  chiuso non ha la copia, chiede «Esporto i dati economici di …?»; **senza terminale**
+  (la routine lanciata da Claude in chat) stampa il comando e non scrive: la domanda la
+  gira Claude a Mattia.
+- Misurato il 4/12: novembre dal 26 fa 13 righe, −125,41 €. Con l'apertura di **175,73 €**
+  (il conto RTW di MattiaP all'inizio del 26/11; cassa 0) più dicembre (+9,59) si arriva
+  esattamente ai 59,91 € dell'app. L'apertura la registra **AroS**, non il file: non è un
+  versamento vero.
+

@@ -32,6 +32,13 @@
   le partite» spiega i passi dallo stato del giro, per chi gioca, chi segue e l'aiutante. Non
   preme niente (provato su pagina finta). «Come scegliamo» ora la vede anche chi segue il banco.
   ✅ **Provata da Mattia sul telefono il 4/12: funziona.** Dettagli in `note/scalata.md`.
+- **Export dei soldi per il Contabile di AroS** (briefing di AroS, solo `btscout/`): un CSV
+  al mese con i soldi di **MattiaP dal 26/11**, `scripts/export-aros.js --mese=2026-11
+  --esegui`; in coda a `aggiorna.js` chiede se esportare i mesi chiusi mancanti. Provato
+  in una cartella temporanea: novembre 13 righe, −125,41 €, i conti tornano coi 59,91 €
+  dell'app. ⚠️ **Novembre non è ancora esportato**: prima AroS deve far partire Tipster
+  dal 26/11 con 175,73 € di apertura (prompt dato a Mattia il 4/12). Dettagli in
+  `note/dati.md`, in fondo.
 
 ## ▶️ Il 30 novembre 2026
 
@@ -507,6 +514,7 @@ leggi "884 partite" o "440 crediti" e siamo a marzo, sono vecchi di mesi.
 
 | | commit |
 |---|---|
+| **Export per AroS**: `btscout/scripts/export-aros.js`, regole in `lib/export-aros.js`, in coda a `aggiorna.js` (4/12) | (questo) |
 | **Visita guidata di RTW** («?» rosso, `lib/guidaRtw.js`, `GuidaRtw`, `scripts/prova-guida.mjs`); «Come scegliamo» anche per chi segue (4/12) | 1.94.00 |
 | Note: **misura `eu` contro `eu+uk`** sull'attendibilità, 0,17 punti in media (4/12) | `c5ed298` |
 | **League One e Grecia**, quote 1X2 solo `eu` (4/12) | `fbfa16c` |
