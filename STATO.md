@@ -580,8 +580,9 @@ state provate simulando uno user e un admin in una transazione annullata.
 
 ### ⚠️ Quello che resta aperto, e va deciso da Mattia
 
-- **Il Tipster di AroS** (10/12): progetto in `note/tipster.md`, **da approvare**, nessun codice
-  scritto. Aggiornamento automatico martedì e venerdì, scaletta solo proposta, rapporto che l'agente legge.
+- **Il Tipster di AroS** (10/12): fattibile. Il manuale da dare ad AroS è
+  `note/bettertrade-per-aros.md`; il progetto è in `note/tipster.md`, **da approvare**, nessun codice
+  scritto (Mattia: per ora solo la spiegazione). Aggiornamento automatico martedì e venerdì, scaletta solo proposta, rapporto che l'agente legge.
 
 | | |
 |---|---|

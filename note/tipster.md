@@ -1,6 +1,7 @@
 # Il Tipster di AroS: progetto (10/12/2026)
 
 **Stato: PROPOSTA, da approvare da Mattia. Nessun codice scritto, niente installato.**
+Mattia, 10/12: per ora solo il documento che spiega BetterTrade ad AroS, `note/bettertrade-per-aros.md`.
 
 Richiesta di Mattia (10/12): un agente di AroS che tenga aggiornati i dati, controlli e
 pianifichi i crediti e prepari la scaletta della settimana.
