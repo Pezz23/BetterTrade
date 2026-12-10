@@ -8,10 +8,16 @@
 > siamo, cosa è in corso e cosa è ancora aperto**. Lo storico si apre quando
 > serve capire *perché* una cosa è fatta così, non per sapere cosa manca.
 
-**Ultimo aggiornamento:** 4 dicembre 2026 · app alla versione **1.94.00**
+**Ultimo aggiornamento:** 10 dicembre 2026 (solo dati) · app alla versione **1.94.00**
 (pushato). Migrazioni `sql/54`-`69` applicate; la funzione `aggiorna-risultati` è alla **versione 8** (con E2 e G1).
 
 ## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
+
+**Il 10/12, solo dati:** routine completa (`aggiorna.js`) alle 9:58, più i risultati da ESPN:
+276 partite in calendario fino al 20/1 (250 entro il 21/12), **381 crediti** rimasti,
+Importazioni a 0. Senza risultato né su football-data né su ESPN: Olympiakos-AEK del 5/12
+e Den Haag-Excelsior del 6/12 (probabili rinvii, non verificato).
+⚠️ **Export per AroS in sospeso**: Mattia non ha ancora passato il prompt ad AroS.
 
 **Il 4/12** (`1.93.00`):
 - Routine completa al mattino: calendario fino al 14/12, 288 partite, crediti di
@@ -410,8 +416,8 @@ del **23 ottobre** — una giornata lunga — su **dati** e **scheda partita**:
 cd app && npm run dev          # il server di sviluppo non resta acceso fra le sessioni
 ```
 
-**Dati aggiornati il 24/11** (routine completa, calendario fino al 7/12, 221 crediti
-rimasti: dettaglio in «Dove siamo»). Quello che segue è del 29/10.
+**Dati aggiornati il 10/12** (routine completa, 381 crediti rimasti: dettaglio in
+«Dove siamo»). Quello che segue è del 29/10.
 
 **Dati aggiornati il 29/10 a mezzogiorno** (routine completa, 1.326 partite
 dello storico reimportate, `andamento` a 164.063 righe). Primo giro vero della
