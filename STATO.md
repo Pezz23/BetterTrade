@@ -17,7 +17,11 @@
 276 partite in calendario fino al 20/1 (250 entro il 21/12), **381 crediti** rimasti,
 Importazioni a 0. Senza risultato né su football-data né su ESPN: Olympiakos-AEK del 5/12
 e Den Haag-Excelsior del 6/12 (probabili rinvii, non verificato).
-⚠️ **Export per AroS in sospeso**: Mattia non ha ancora passato il prompt ad AroS.
+✅ **Export per AroS a posto, non più in sospeso** (Mattia, 10/12: si parte da oggi): `AROS_DAL` è
+`2026-12-10`, **novembre non si esporta**, il primo file è `bettertrade-2026-12.csv`, a
+gennaio: lo chiede da sola la coda di `aggiorna.js`. ⚠️ **Da sistemare in AroS, non qui:** il
+saldo iniziale è **52,37 €** (inizio del 10/12 a Roma), non 47,37 €: quello comprende già il −5 €
+segnato il 10/12 alle 16:25, che sarà nel file e si conterebbe due volte.
 
 **Il 4/12** (`1.93.00`):
 - Routine completa al mattino: calendario fino al 14/12, 288 partite, crediti di
@@ -39,11 +43,10 @@ e Den Haag-Excelsior del 6/12 (probabili rinvii, non verificato).
   preme niente (provato su pagina finta). «Come scegliamo» ora la vede anche chi segue il banco.
   ✅ **Provata da Mattia sul telefono il 4/12: funziona.** Dettagli in `note/scalata.md`.
 - **Export dei soldi per il Contabile di AroS** (briefing di AroS, solo `btscout/`): un CSV
-  al mese con i soldi di **MattiaP dal 26/11**, `scripts/export-aros.js --mese=2026-11
+  al mese con i soldi di **MattiaP**, `scripts/export-aros.js --mese=AAAA-MM
   --esegui`; in coda a `aggiorna.js` chiede se esportare i mesi chiusi mancanti. Provato
   in una cartella temporanea: novembre 13 righe, −125,41 €, i conti tornano coi 59,91 €
-  dell'app. ⚠️ **Novembre non è ancora esportato**: prima AroS deve far partire Tipster
-  dal 26/11 con 175,73 € di apertura (prompt dato a Mattia il 4/12). Dettagli in
+  dell'app. La partenza era il 26/11, **spostata al 10/12** (sopra). Dettagli in
   `note/dati.md`, in fondo.
 
 ## ▶️ Il 30 novembre 2026

@@ -544,7 +544,7 @@ Polonia su football-data hanno solo risultati e quote: VPM lì sarebbe debole.
 Briefing di AroS: `AroS/briefing/da-applicare/export-bettertrade.md` (v2). Un CSV al mese,
 `bettertrade-AAAA-MM.csv`, in `AroS/conti/import/`, per il conto «Tipster» di AroS.
 
-- ⚠️⚠️ **Solo i soldi di MattiaP, dal 26/11/2026** (Mattia, 4/12: aveva detto anche
+- ⚠️⚠️ **Solo i soldi di MattiaP, dal 10/12/2026** (Mattia, 4/12: aveva detto anche
   superadmin, poi ha cambiato idea; e Admin, che tiene il banco, non ha soldi suoi: le
   puntate del banco sono di chi lo segue, e quelle **non devono mai uscire**). Utente,
   lettera dell'id (`b`), data di partenza e cartella stanno in `btscout/.env` (`AROS_*`).
@@ -570,7 +570,14 @@ Briefing di AroS: `AroS/briefing/da-applicare/export-bettertrade.md` (v2). Un CS
   chiuso non ha la copia, chiede «Esporto i dati economici di …?»; **senza terminale**
   (la routine lanciata da Claude in chat) stampa il comando e non scrive: la domanda la
   gira Claude a Mattia.
-- Misurato il 4/12: novembre dal 26 fa 13 righe, −125,41 €. Con l'apertura di **175,73 €**
+- ⚠️ **Si parte dal 10/12/2026** (Mattia, 10/12: «svuotiamo i dati e partiamo da oggi»; prima
+  era il 26/11). **Novembre non si esporta** e lo script lo rifiuta; il primo file è
+  `bettertrade-2026-12.csv`, a gennaio. In BetterTrade non si è svuotato niente: è cambiato
+  solo `AROS_DAL`. **Apertura: 52,37 €**, il saldo all'inizio del 10/12 a Roma. AroS aveva
+  scritto 47,37 €, che è il saldo **dopo** il −5 € segnato quel giorno alle 16:25: il file
+  comprende quel −5 €, quindi con 47,37 si conterebbe due volte. Regola: l'apertura è il
+  conto di adesso **meno** gli eventi dal giorno di partenza in poi.
+- Misurato il 4/12, con la vecchia partenza: novembre dal 26 fa 13 righe, −125,41 €. Con l'apertura di **175,73 €**
   (il conto RTW di MattiaP all'inizio del 26/11; cassa 0) più dicembre (+9,59) si arriva
   esattamente ai 59,91 € dell'app. L'apertura la registra **AroS**, non il file: non è un
   versamento vero.

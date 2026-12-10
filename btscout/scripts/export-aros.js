@@ -4,8 +4,8 @@
 // Le regole stanno in `lib/export-aros.js` (provate da `prova-export-aros.js`);
 // qui si leggono gli eventi e si scrivono i file.
 //
-//   node --env-file=.env scripts/export-aros.js --mese=2026-11            # prova a vuoto
-//   node --env-file=.env scripts/export-aros.js --mese=2026-11 --esegui
+//   node --env-file=.env scripts/export-aros.js --mese=2026-12            # prova a vuoto
+//   node --env-file=.env scripts/export-aros.js --mese=2026-12 --esegui
 //   node --env-file=.env scripts/export-aros.js --chiedi                  # in coda a aggiorna.js
 //   pomelli: --cartella=<dove va il CSV>  --archivio=<dove vanno copie e rapporti>
 //            (nelle prove: una cartella temporanea, mai AroS)
@@ -18,7 +18,7 @@
 // Configurazione in `btscout/.env`:
 //   AROS_UTENTE   l'id (uuid) di MattiaP, l'unico utente esportato
 //   AROS_LETTERA  la lettera fissa dell'utente negli id (b)
-//   AROS_DAL      il primo giorno esportato (2026-11-26)
+//   AROS_DAL      il primo giorno esportato (2026-12-10)
 //   AROS_CARTELLA la cartella di import di AroS
 //
 // `--chiedi`: se c'è un mese chiuso non ancora esportato chiede «Esporto?»; se
@@ -72,7 +72,7 @@ function idAltrove(mese) {
 }
 
 async function esporta(mese, esegui) {
-  if (!/^\d{4}-\d{2}$/.test(mese)) return ferma(`mese non valido: «${mese}» (si scrive 2026-11)`);
+  if (!/^\d{4}-\d{2}$/.test(mese)) return ferma(`mese non valido: «${mese}» (si scrive 2026-12)`);
   if (mese >= meseDiRoma()) return ferma(`${nomeMese(mese)} non è ancora finito: si esportano solo mesi chiusi`);
   if (mese < meseDi(DAL)) return ferma(`l'export parte dal ${DAL}`);
 
