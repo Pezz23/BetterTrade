@@ -580,6 +580,9 @@ state provate simulando uno user e un admin in una transazione annullata.
 
 ### ⚠️ Quello che resta aperto, e va deciso da Mattia
 
+- **Il Tipster di AroS** (10/12): progetto in `note/tipster.md`, **da approvare**, nessun codice
+  scritto. Aggiornamento automatico martedì e venerdì, scaletta solo proposta, rapporto che l'agente legge.
+
 | | |
 |---|---|
 | ~~**Il banco non ha ancora chiuso una giocata vera**~~ | ✅ **20/11**: 11 passi con esito dal 4/11 al 9/11, 2 presi |
