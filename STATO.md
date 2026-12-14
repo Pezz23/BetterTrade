@@ -13,6 +13,13 @@
 
 ## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
 
+**Il 14/12, solo dati:** routine completa (backup 19/19, `aggiorna.js`), **339 crediti** rimasti,
+calendario fino al 21/1 (181 partite entro il 21/12), Importazioni a 0, saldi coerenti. Il passaggio ESPN
+è caduto per la rete (ECONNRESET, poi ENOTFOUND) e **il processo è rimasto appeso 48 minuti** invece di
+fermarsi: fermato e rilanciato, finito pulito; i risultati del weekend erano già entrati. Ancora senza
+risultato, probabili rinvii: Kortrijk-Mechelen (23/10), Castellon-Eibar (6/11), Olympiakos-AEK (5/12);
+nuove fra le rinviate Den Haag-Excelsior (6/12) e Kairat-Craiova (10/12).
+
 **Il 10/12, solo dati:** routine completa (`aggiorna.js`) alle 9:58, più i risultati da ESPN:
 276 partite in calendario fino al 20/1 (250 entro il 21/12), **381 crediti** rimasti,
 Importazioni a 0. Senza risultato né su football-data né su ESPN: Olympiakos-AEK del 5/12
@@ -419,7 +426,7 @@ del **23 ottobre** — una giornata lunga — su **dati** e **scheda partita**:
 cd app && npm run dev          # il server di sviluppo non resta acceso fra le sessioni
 ```
 
-**Dati aggiornati il 10/12** (routine completa, 381 crediti rimasti: dettaglio in
+**Dati aggiornati il 14/12** (routine completa, 339 crediti rimasti: dettaglio in
 «Dove siamo»). Quello che segue è del 29/10.
 
 **Dati aggiornati il 29/10 a mezzogiorno** (routine completa, 1.326 partite

@@ -582,3 +582,11 @@ Briefing di AroS: `AroS/briefing/da-applicare/export-bettertrade.md` (v2). Un CS
   esattamente ai 59,91 € dell'app. L'apertura la registra **AroS**, non il file: non è un
   versamento vero.
 
+## Un processo appeso dopo una caduta di rete (14/12/2026)
+
+`aggiorna-risultati.js` dopo la routine: la connessione a Postgres è caduta (`ECONNRESET`), il passo
+dei campionati è fallito come previsto, ma quello delle coppe è rimasto **fermo 48 minuti** su
+«scrittura fallita (ENOTFOUND), riprovo fra 2s» senza più riprovare né uscire. A rete tornata si
+ferma il processo e si rilancia: le scritture aggiornano le stesse righe, niente doppioni. ⚠️ Per il
+giro automatico del Tipster serve un **tempo massimo** per ogni passo: su macOS `timeout` non c'è.
+
