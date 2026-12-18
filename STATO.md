@@ -13,6 +13,12 @@
 
 ## ▶️ DOVE SIAMO — 4 dicembre 2026, leggi questo per primo
 
+**Il 18/12, solo dati** (alle 14:20, prima delle 18): routine completa, backup 19/19, **301 crediti**
+(38 usati: Ligue 2 e Conference senza partite in programma), calendario fino al 21/1, 150 partite fino a
+lunedì 21/12 ma **nessuna con Bet365**: football-data non aveva ancora il blocco del weekend. Un giro
+dopo le 18 lo porta (~42 crediti). Importazioni a 0, saldi coerenti; senza risultato da ieri sera
+Craiova-København (Conference, 17/12).
+
 **Il 14/12, solo dati:** routine completa (backup 19/19, `aggiorna.js`), **339 crediti** rimasti,
 calendario fino al 21/1 (181 partite entro il 21/12), Importazioni a 0, saldi coerenti. Il passaggio ESPN
 è caduto per la rete (ECONNRESET, poi ENOTFOUND) e **il processo è rimasto appeso 48 minuti** invece di
@@ -426,7 +432,7 @@ del **23 ottobre** — una giornata lunga — su **dati** e **scheda partita**:
 cd app && npm run dev          # il server di sviluppo non resta acceso fra le sessioni
 ```
 
-**Dati aggiornati il 14/12** (routine completa, 339 crediti rimasti: dettaglio in
+**Dati aggiornati il 18/12** (routine completa, 301 crediti rimasti, Bet365 del weekend ancora assente: dettaglio in
 «Dove siamo»). Quello che segue è del 29/10.
 
 **Dati aggiornati il 29/10 a mezzogiorno** (routine completa, 1.326 partite
